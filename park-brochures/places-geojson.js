@@ -396,7 +396,7 @@ var park = {
             },
             "type": "Feature",
             "properties": {
-				"popupContent": "Denali National Park and Preserve<br>" + DENA_map + DENA_catalog + DENA_gmp
+				"popupContent": "Denali National Park and Preserve<br>" + DENA_map + DENA_catalog + DENA_gmp + DENA_usgs
             },
             "id": 28
         }, 

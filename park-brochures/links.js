@@ -53,6 +53,7 @@ let CIRO_gmp = "<a href='https://eosfcweb01.eosfc-intl.net/N94044/OPAC/Details/R
 let DENA_map = "<a href='https://www.nps.gov/dena/planyourvisit/maps.htm'>Park map/brochure</a><br>"
 let DENA_catalog = "<a href='https://eosfcweb01.eosfc-intl.net/N94044/OPAC/Search/SimpleSearch.aspx?txtSearch=Denali+Park+DENA&selectUsing=2.0&rows=20>'>Library catalog search</a></br>"
 let DENA_gmp = "<a href='https://eosfcweb01.eosfc-intl.net/N94044/OPAC/Details/Record.aspx?BibCode=64437675'>General management plan</a><br>"
+let DENA_usgs = "<a href='https://library.nps.gov/vufind/Search/Results?filter%5B%5D=institution%3A%22U.S.+Geological+Survey+%28USGS%29%22&filter%5B%5D=building%3A%22Denali+National+Park+and+Preserve+%28DENA%29%22&type=AllFields'>USGS reports</a><br>"
 
 // Scotty's Castle in Death Valley National Park, 2012.<br><a href='http://npgallery.nps.gov/AssetDetail/1db25a86-b6a6-470f-a37e-e30be933a59f'>Park brochure, 12/27/2012</a><br>
 let DEVA_map = "<a href='https://www.nps.gov/deva/planyourvisit/maps.htm'>Park map/brochure</a><br>"
