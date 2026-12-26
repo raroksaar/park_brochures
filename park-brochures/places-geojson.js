@@ -2,6 +2,69 @@
 var park = {
     "type": "FeatureCollection",
     "features": [
+        // from databricks
+        {
+        "type": "Feature",
+        "geometry": {
+            "type": "Point",
+            "coordinates": [
+            -85.644287109375,
+            37.611629486084
+            ]
+        },
+        "properties": {
+            "popupContent": "Abraham Lincoln Birthplace National Historical Park<br>",
+            "parkcode": "ABLI",
+            "parkname": "Abraham Lincoln Birthplace National Historical Park",
+
+        }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                -77.0259628295898,
+                38.9165496826172
+                ]
+            },
+            "properties": {
+                "popupContent": "African American Civil War Memorial<br>",
+                "parkcode": "AFAM",
+                "parkname": "African American Civil War Memorial"
+            }
+            },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                -156.081705,
+                59.002976
+                ]
+            },
+            "properties": {
+                "popupContent": "Alagnak Wild River<br>",
+                "parkcode": "ALAG",
+                "parkname": "Alagnak Wild River"
+            }
+            },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                -156.025497436523,
+                19.6788291931152
+                ]
+            },
+            "properties": {
+                "parkcode": "ALKA",
+                "popupContent": "Ala Kahakai National Historic Trail"
+            }
+         },
+
+        ////////////
       {
             "geometry": {
                 "type": "Point",
