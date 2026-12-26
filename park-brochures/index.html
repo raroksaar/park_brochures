@@ -172,6 +172,20 @@ echo document.getElementById('categoryFilter').value() -->
 			return L.marker(latlng, {icon: visitor_icon});
 		}
 	}).addTo(map);
+
+	const allparkLayer = L.geoJSON([all_park], {
+
+		style(feature) {
+			return feature.properties && feature.properties.style;
+		},
+
+		onEachFeature,
+
+		pointToLayer(feature, latlng) {
+			return L.marker(latlng, {icon: visitor_icon});
+		}
+	}).addTo(map);
+
 	
 	const habsLayr = L.geoJSON([habs], {
 		style(feature) {

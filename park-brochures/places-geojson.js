@@ -1,8 +1,8 @@
-
-var park = {
+var all_park = {
     "type": "FeatureCollection",
     "features": [
         // from databricks
+
         {
         "type": "Feature",
         "geometry": {
@@ -19,7 +19,8 @@ var park = {
 
         }
         },
-        {
+
+                {
             "type": "Feature",
             "geometry": {
                 "type": "Point",
@@ -63,6 +64,15 @@ var park = {
                 "popupContent": "Ala Kahakai National Historic Trail"
             }
          },
+
+        		]
+}  
+
+
+var park = {
+    "type": "FeatureCollection",
+    "features": [
+
 
         ////////////
       {
